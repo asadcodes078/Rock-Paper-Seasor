@@ -1,0 +1,100 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  body {
+    font-family: system-ui, sans-serif;
+    background: #f4f4f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+  }
+  .game {
+    background: #fff;
+    border-radius: 16px;
+    padding: 32px 40px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    width: 360px;
+  }
+  h1 {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  .scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 20px;
+  }
+  .scoreboard div p:first-child {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+  }
+  .scoreboard div p:last-child {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .faceoff {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 16px;
+    min-height: 70px;
+  }
+  .faceoff .icon {
+    font-size: 40px;
+  }
+  .faceoff .label {
+    font-size: 12px;
+    color: #666;
+    margin-top: 4px;
+  }
+  #result-text {
+    font-size: 16px;
+    font-weight: 600;
+    min-height: 24px;
+    margin: 0 0 20px;
+  }
+  .choices {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  button {
+    font-size: 14px;
+    cursor: pointer;
+    border: 1px solid #ccc;
+    background: #fafafa;
+    border-radius: 10px;
+    padding: 12px 16px;
+    transition: background 0.15s, transform 0.1s;
+  }
+  button:hover {
+    background: #eee;
+  }
+  button:active {
+    transform: scale(0.96);
+  }
+  .choices button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    font-size: 22px;
+    width: 90px;
+  }
+  .choices button span {
+    font-size: 13px;
+  }
+  #reset-btn {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
